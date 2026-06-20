@@ -1,4 +1,4 @@
-**Privacy Policy**
+**Privacy Policy** 
 
 This privacy policy applies to the BeforeYouForward app for mobile devices, together with any related services operated by Raman Rawat (collectively, the "Application"). Raman Rawat is hereby referred to as the "Service Provider".
 
